@@ -44,6 +44,9 @@ node setup.js
 docker compose up -d --build
 ```
 
+4. Access the site
+You can access the site on your local machines port `7272`, i.e., by visiting `https://localhost:7272/`, this port can be changed in the `docker-compose.yml` file.
+
 ## Rest API
 
 All endpoints require a valid session cookie and a valid CSRF token header.
